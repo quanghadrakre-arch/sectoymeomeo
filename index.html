@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELORA | インティメートウェルネス</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #faf7f7;
+  color: #292329;
+}
+
+/* HEADER */
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: #9d5875;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  min-height: 500px;
+  background:
+    linear-gradient(90deg,rgba(30,20,30,.85),rgba(30,20,30,.3)),
+    url("https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #eadde4;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 32px;
+  background: #d99bb5;
+  color: #241c25;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+/* PRODUCTS */
+section {
+  padding: 70px 8%;
+}
+
+h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #0000000a;
+  text-align: center;
+  padding-bottom: 25px;
+  transition: .3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background: #f4edf1;
+  padding: 15px;
+}
+
+.product h3 {
+  margin: 20px 0 10px;
+  font-size: 20px;
+}
+
+.price {
+  color: #a34e75;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.product button {
+  border: 0;
+  background: #9d5875;
+  color: white;
+  padding: 13px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.product button:hover {
+  background: #75405a;
+}
+
+/* FEATURES */
+.features {
+  background: #f0e7ec;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  gap: 20px;
+  padding: 45px 7%;
+}
+
+.features strong {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+
+/* FOOTER */
+footer {
+  background: #241c25;
+  color: #ddd;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer h3 {
+  font-size: 25px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+footer p {
+  margin: 10px;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 700px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .features {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">VELORA</div>
+
+  <nav>
+    <a href="#">ホーム</a>
+    <a href="#products">商品一覧</a>
+    <a href="#about">ブランド紹介</a>
+    <a href="#contact">お問い合わせ</a>
+  </nav>
+</header>
+
+<!-- BANNER -->
+<div class="hero">
+  <h1>Discover Your Pleasure</h1>
+
+  <p>
+    自分らしいセルフケアと
+    インティメートウェルネスの世界へ。
+  </p>
+
+  <a href="#products" class="btn">
+    今すぐチェック
+  </a>
+</div>
+
+<!-- PRODUCTS -->
+<section id="products">
+
+  <h2>おすすめ商品</h2>
+
+  <div class="products">
+
+    <!-- PRODUCT 01 -->
+    <div class="product">
+
+      <img
+        src="https://www.4playessentials.co.za/cdn/shop/files/4Play_Essentials_Basic_Explorer_Sex_Toy_Kit_Set_of_4.jpg?v=1740479732&width=1600"
+        alt="Velora Ivory">
+
+      <h3>Velora Ivory</h3>
+
+      <div class="price">599,000₫</div>
+
+      <button onclick="buy('Velora Ivory')">
+        今すぐ購入
+      </button>
+
+    </div>
+
+    <!-- PRODUCT 02 -->
+    <div class="product">
+
+      <img
+        src="https://product.hstatic.net/200000815805/product/may-sextoy-thu-dam-cho-nu-2-dau-tu-dong-toa-nhiet-cao-cap-4_f6c494e40cf24e1f8f262ae1a54ec23f_master.jpg"
+        alt="Velora Mint">
+
+      <h3>Velora Mint</h3>
+
+      <div class="price">799,000₫</div>
+
+      <button onclick="buy('Velora Mint')">
+        今すぐ購入
+      </button>
+
+    </div>
+
+    <!-- PRODUCT 03 -->
+    <div class="product">
+
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5_tK4ljqZYWLVlRJWEN1HIRAMbtbezhy5VZjMNknRpw&s=10"
+        alt="Velora Pink">
+
+      <h3>Velora Pink</h3>
+
+      <div class="price">999,000₫</div>
+
+      <button onclick="buy('Velora Pink')">
+        今すぐ購入
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<div class="features" id="about">
+
+  <div>
+    <strong>🔒 プライバシー保護</strong>
+    <p>お客様の個人情報を大切に保護します</p>
+  </div>
+
+  <div>
+    <strong>📦 秘密厳守の配送</strong>
+    <p>中身が分からない梱包でお届けします</p>
+  </div>
+
+  <div>
+    <strong>💎 品質へのこだわり</strong>
+    <p>安全性に配慮した素材を使用</p>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer id="contact">
+
+  <h3>VELORA</h3>
+
+  <p>インティメートウェルネス＆セルフケア</p>
+
+  <p>カスタマーサポート：WhatsApp</p>
+
+  <p>© 2026 VELORA. All rights reserved.</p>
+
+  <p>18歳以上のお客様を対象としています。</p>
+
+</footer>
+
+<!-- WHATSAPP -->
+<script>
+
+function buy(product) {
+
+  const phone = "84900000000";
+
+  const message = encodeURIComponent(
+    "こんにちは。" + product + "を購入したいです。"
+  );
+
+  window.open(
+    "https://wa.me/" + phone + "?text=" + message,
+    "_blank"
+  );
+
+}
+
+</script>
+
+</body>
+</html>
